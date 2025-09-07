@@ -1,0 +1,507 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 90%;
+}
+
+.zzz {
+    display: flex;
+    justify-content: end;
+}
+
+.bb {
+    padding: 24px 16px;
+    background-color: #110B24 !important;
+}
+
+.ccc li a {
+    font-size: 14px;
+    color: #fff;
+}
+
+.ccc {
+    gap: 41px;
+}
+
+.pp {
+    color: #fff;
+}
+
+.vv {
+    font-size: 32px;
+    font-weight: 700;
+    color: #fff;
+}
+
+
+
+.hero-section {
+    background-color: #110B24;
+    padding: 70px 0 80px 40px;
+    display: flex;
+    overflow: hidden;
+    position: relative;
+
+
+}
+
+.hero-oppenings {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.hero-oppening h1 {
+    color: white;
+    max-width: 690px;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.hero-oppening p {
+    color: #BEBDC3;
+    margin: 65px 0 0;
+    max-width: 430px;
+}
+
+.buttons-div {
+    margin: 30px 0 0;
+    display: flex;
+    gap: 20px;
+}
+
+.yes {
+    background-color: #4B00FF;
+    padding: 10px 22px;
+    border-color: transparent;
+    border-radius: 25px;
+    color: #fff;
+}
+
+.no {
+    background-color: #FF00FF;
+    padding: 10px 22px;
+    border-color: transparent;
+    border-radius: 25px;
+    color: #fff;
+}
+
+.hero-img {
+    width: 1000px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    z-index: 0;
+    right: -10%;
+    top: 20%;
+}
+
+.hero-img img {
+    width: 100%;
+}
+
+.animation {
+    display: flex;
+    justify-content: flex-end !important;
+}
+
+
+.example {
+    align-items: center;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border-radius: 32px;
+    height: 248px;
+    width: 340px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    animation-iteration-count: infinite;
+    animation-name: example;
+    animation-duration: 3s;
+    border: 1px solid #ffffff1a;
+    background: #ffffff05;
+    flex-direction: column;
+    z-index: 10;
+    position: relative;
+    margin-top: 120px;
+    margin-left: 50px;
+
+}
+
+.text {
+    display: flex;
+    gap: 50px;
+    color: #fff;
+}
+
+.text p {
+    width: 103px;
+    font-size: 14px;
+}
+
+.text h1 {
+    font-size: 44px;
+    font-weight: 700;
+}
+
+@keyframes example {
+    0% {
+        top: -80px;
+    }
+
+    25% {
+        top: -40px;
+
+    }
+
+    50% {
+        bottom: 40px;
+
+    }
+
+    100% {
+        bottom: 80px;
+    }
+}
+
+.biz {
+    background-color: #110B24;
+    padding: 50px 0;
+}
+
+.biz-oppening {
+    color: #fff;
+    text-align: center;
+}
+
+.biz-oppening h3 {
+    padding: 0 0 30px;
+}
+
+.biz-melumatlar {
+    width: 100% !important;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 10px 0;
+    justify-content: center;
+}
+
+.biz-melumat {
+    border: 1px solid #ffffff1a;
+    border-radius: 32px;
+    max-width: 300px;
+    height: 260px;
+    padding: 30px 25px;
+}
+
+.biz-melumat img {
+    width: 70px;
+    border-radius: 50%;
+    height: 70px;
+}
+
+.biz-melumat p {
+    min-width: 248px;
+    color: #fff;
+    padding: 10px 0;
+    margin: 0;
+
+}
+
+
+.xidmet {
+    background-color: #110B24;
+}
+
+.xidmetler-oppening {
+    text-align: center;
+    color: #fff;
+    padding: 100px 0;
+}
+
+.xidmet-garts {
+    flex-wrap: wrap;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.xidmet-gart {
+    color: #fff;
+    padding: 30px 25px;
+    border: 1px solid #4B455A;
+    width: 343px;
+    border-radius: 15px;
+    background-color: #251736;
+
+}
+
+.xidmet-gart h6 {
+    width: 290px;
+}
+
+.xidmet-gart ul {
+    width: 290px;
+    padding: 0;
+    line-height: 1.7;
+}
+
+.xidmet-gart ul li {
+    font-size: 14px;
+    list-style: none;
+}
+
+.tez {
+    background-color: #110B24;
+    padding: 100px 0;
+}
+
+.tez-tez-oppening {
+    color: #fff;
+    text-align: center;
+}
+
+.tez-buttons {
+    padding: 50px 0 0 0;
+
+}
+
+.tez-button {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    align-items: center;
+}
+
+.tez-button i {
+    color: #fff;
+}
+
+.tez-button button {
+    background-color: #110B24;
+    border: solid transparent;
+    color: #fff;
+    font-size: 18px;
+    width: 100%;
+    display: flex;
+    height: 50px;
+    border-radius: 5px;
+    align-items: center;
+
+}
+
+
+.contact-us {
+    padding: 60px 0;
+    background-color: #110B24;
+}
+
+.contact-us h1 {
+    color: #fff;
+}
+
+.contact-content {
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+.contact-text {
+    max-width: 600px;
+}
+
+form {
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+form div {
+    width: 100%;
+    display: flex;
+    gap: 20px;
+}
+
+
+form input,
+textarea,
+select {
+    padding: 8px 16px;
+    border-radius: 8px;
+    background-color: rgb(255, 255, 255);
+}
+
+form div input {
+    width: 50%;
+}
+
+
+footer {
+    color: #fff;
+    text-align: center;
+    background-color: #110B24;
+    padding: 50px 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:1400px) {
+    .hero-img {
+        width: 900px;
+
+    }
+}
+
+@media screen and (max-width:1200px) {}
+
+
+@media screen and (max-width:1300px) {
+    .hero-img {
+        width: 800px;
+        right: -31%;
+        top: 20%;
+
+    }
+}
+
+
+
+@media screen and (max-width:1180px) {
+
+    .hero-img {
+        display: none;
+    }
+}
+
+
+
+
+@media screen and (max-width:900px) {
+    .contact-content {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+
+    }
+
+    form {
+        width: 90%;
+    }
+
+    .contact-text {
+        max-width: 90%;
+        text-align: center;
+    }
+
+
+}
+
+@media screen and (max-width:770px) {
+    .tez-button button {
+        font-size: 12px;
+    }
+}
+
+
+@media screen and (max-width:605px) {
+
+
+    .hero-oppening h1 {
+        color: white;
+        max-width: 690px;
+        font-size: 42px;
+        font-weight: 500;
+    }
+
+}
+
+@media screen and (max-width:525px) {
+
+
+    .hero-oppening h1 {
+        color: white;
+        max-width: 690px;
+        font-size: 40px;
+        font-weight: 500;
+    }
+
+}
+
+@media screen and (max-width:586px) {
+
+
+    .hero-oppening h1 {
+        color: white;
+        max-width: 690px;
+        font-size: 37px;
+        font-weight: 500;
+    }
+
+}
+
+
+@media screen and (max-width:455px) {
+
+
+    .hero-oppening h1 {
+        color: white;
+        max-width: 690px;
+        font-size: 35px;
+        font-weight: 500;
+    }
+
+    .tez-button button {
+        font-size: 10px;
+    }
+}
+
+@media screen and (max-width:430px) {
+
+
+    .hero-oppening h1 {
+        color: white;
+        max-width: 80%;
+        font-size: 26px;
+        font-weight: 500;
+    }
+    .hero-oppening p{
+        max-width: 80%;
+    }
+
+    .example{
+        display: none;
+    }
+
+}
